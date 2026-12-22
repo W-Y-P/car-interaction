@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "芝麻星夜 · Sesame",
+  "short_name": "芝麻星夜",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060d19",
+  "theme_color": "#060d19",
+  "description": "By Lutao · 和芝麻一起看星空、听音乐、跳舞。",
+  "icons": [
+    {
+      "src": "sesame-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "sesame-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "sesame-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
